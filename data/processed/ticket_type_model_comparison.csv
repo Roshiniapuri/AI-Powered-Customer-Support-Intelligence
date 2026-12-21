@@ -1,0 +1,6 @@
+Model,Accuracy,Macro F1
+Majority Baseline,20.69,
+Logistic Regression (TF-IDF),21.78,0.2174
+Linear SVM (TF-IDF),21.37,0.2137
+Multinomial Naive Bayes,21.02,0.2089
+Logistic Regression (Engineered Features),19.89,0.1987

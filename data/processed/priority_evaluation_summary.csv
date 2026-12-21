@@ -1,0 +1,9 @@
+Finding,Result
+Total records,8469
+Number of priority classes,4
+Majority baseline accuracy,25.88%
+Logistic Regression accuracy,24%
+Linear SVM accuracy,23%
+Multinomial Naive Bayes accuracy,24%
+Best model,No model beats baseline
+Conclusion,Ticket text has weak predictive signal for priority

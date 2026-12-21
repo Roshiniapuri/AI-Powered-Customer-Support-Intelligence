@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1
+Majority Baseline,25.86,
+Logistic Regression,24.5,0.245
+Multinomial Naive Bayes,23.85,0.2365
+Linear SVM,23.2,0.2321
